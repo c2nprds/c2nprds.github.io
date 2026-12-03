@@ -1,0 +1,19 @@
+index.html
+  s_19e06ef6502d9c::t_e902867354f948 88,102-107,125-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8f5d11cb7c5d856d99eb2e6a172757158812afc7",
+  "prompts": {},
+  "sessions": {
+    "s_19e06ef6502d9c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3d24d3f1-8162-46a8-bf1a-ade3ced33824",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "c2nprds <c2nprds@gmail.com>"
+    }
+  }
+}
