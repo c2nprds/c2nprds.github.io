@@ -18,15 +18,15 @@
 <link rel="icon" href="/avatar.png" type="image/png">
 <link rel="apple-touch-icon" href="/avatar.png">
 <script>
-  // Google アナリティクス（GA4。ツール集と同じプロパティ）。c2nprds.com で開いたときだけ計測する（github.io で直接見たときは計測しない）
+  // Google アナリティクス（GA4。c2nprds.com だけのプロパティ。ツール集とは分ける）。c2nprds.com で開いたときだけ計測する（github.io で直接見たときは計測しない）
   if (location.hostname === "c2nprds.com") {
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
     gtag("js", new Date());
-    gtag("config", "G-5T37SDTTTQ");
+    gtag("config", "G-1H492QPNWF");
     var loader = document.createElement("script");
     loader.async = true;
-    loader.src = "https://www.googletagmanager.com/gtag/js?id=G-5T37SDTTTQ";
+    loader.src = "https://www.googletagmanager.com/gtag/js?id=G-1H492QPNWF";
     document.head.append(loader);
   }
 </script>
